@@ -5,6 +5,7 @@
 export interface HeroData {
   name: string;
   role: string;
+  yoe: string;
   tagline: string;
   ps: string;
   photo: string;
@@ -22,6 +23,9 @@ export interface Project {
   tech: string[];
   description: string;
   href?: string;
+  ctaLabel?: string;
+  useCase?: string;
+  highlights?: string[];
 }
 
 export interface ProjectsData {

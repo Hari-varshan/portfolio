@@ -124,6 +124,23 @@ body::after {
   border: 1px solid var(--color-card-border);
 }
 
+/* Live-link project card: distinct cyan-mint tint + border in dark mode */
+.dark .live-project-card {
+  background-color: rgba(10, 31, 24, 0.78);
+  border-color: rgba(112, 219, 207, 0.35);
+}
+
+.dark .live-project-card:hover {
+  border-color: rgba(112, 219, 207, 0.7);
+  box-shadow: 0 10px 30px -10px rgba(112, 219, 207, 0.2);
+}
+
+/* Modal dialog surface in dark mode */
+.dark .project-modal {
+  background-color: #111720;
+  border-color: rgba(112, 219, 207, 0.22);
+}
+
 /* Contact cards: explicit border so they don't dissolve */
 .dark .contact-card {
   background-color: var(--color-card-bg) !important;

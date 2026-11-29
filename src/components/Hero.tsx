@@ -120,7 +120,7 @@ export function Hero() {
             transition={{ duration: 0.4, delay: 0.55, ease: "easeOut" }}
           >
             <span className="role-chip inline-block rounded-full bg-highlight px-4 py-1.5 text-xs font-medium tracking-widest text-navy/60 uppercase">
-              {data.role} · 1.5 YOE
+              {data.role} · {data.yoe}
             </span>
           </motion.div>
 

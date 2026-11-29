@@ -29,7 +29,7 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "Hari Varshan — AI Engineer",
   description:
-    "Personal portfolio of Hari Varshan — AI Engineer specializing in multi-agent systems, RAG pipelines, and production AI.",
+    "Personal portfolio of Hari Varshan — AI Engineer specializing in LLMs, Hybrid RAG, Agentic workflows, Vision AI, Voice AI, and production multi-modal pipelines.",
 };
 
 export default function RootLayout({

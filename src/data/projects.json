@@ -2,32 +2,64 @@
   "sectionTitle": "Selected Work",
   "items": [
     {
+      "id": "docutrace",
+      "title": "DocuTrace",
+      "category": "personal",
+      "href": "https://docutrace.fyi",
+      "ctaLabel": "docutrace.fyi",
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "React",
+        "FastAPI",
+        "Pydantic",
+        "Gemini Flash (Vertex AI)",
+        "pdf.js",
+        "Zustand",
+        "Tailwind CSS",
+        "Vercel",
+        "Cloudflare"
+      ],
+      "description": "A local-first multimodal document intelligence workspace for inspecting and verifying AI extractions. Upload PDFs or scans to extract hierarchical fields, confidence scores, and exact bounding-box highlights linked bidirectionally in a human-in-the-loop QC split view."
+    },
+    {
       "id": "wise",
       "title": "WISE — Web Integrated Search Engine",
       "category": "work",
-      "tech": ["RAG", "Qwen", "Llama", "GPT-5.4-mini"],
-      "description": "Architected a highly scalable hybrid RAG system handling over 15,000 corporate filings. Engineered a querying engine routing between vector search and NL-to-SQL, returning context-aware answers with low latency."
+      "tech": ["Hybrid RAG", "Qwen 0.6B", "Llama", "NL-to-SQL", "GPT-5.4-mini"],
+      "description": "A conversational financial research engine spanning 15,000+ corporate filings. Users can ask natural-language questions across both narrative disclosures and structured tables and get grounded answers in under 10 seconds.",
+      "useCase": "Financial analysts and research teams frequently need answers spread across dense prose disclosures and structured financial tables across thousands of filings. WISE unifies semantic vector search and SQL querying behind a single natural-language interface, automatically dispatching each query down the right path for fast, context-aware answers without manual cross-referencing.",
+      "highlights": [
+        "Smart query router dispatches incoming requests between Qwen 0.6B dense vector retrieval and Llama-driven NL-to-SQL",
+        "Indexes 15,000+ corporate filings for cross-document financial analysis",
+        "Synthesizes context-aware answers via GPT-5.4-mini tuned to hold multi-document queries under 10 seconds"
+      ]
     },
     {
-      "id": "filings-parser",
-      "title": "AI-Based Corporate Filings Parser",
+      "id": "iat-automation",
+      "title": "IAT Automation",
       "category": "work",
-      "tech": ["Pydantic", "Gemini 3 Flash", "Gemini 2.5 Pro"],
-      "description": "Designed an intelligent document processing pipeline extracting structured business data via dynamic Pydantic definitions. Implemented an \"LLM-as-a-Judge\" node to continuously evaluate extraction accuracy."
+      "tech": ["Pydantic", "Gemini 3.8 Flash", "Gemini 3.1 Pro", "LLM-as-a-Judge"],
+      "description": "An adaptive document-to-JSON extraction platform built for unstructured corporate filings. Operations teams can onboard new filing formats without pipeline rewrites while an automated quality judge keeps accuracy above 95%.",
+      "useCase": "Data and operations teams handling diverse corporate filings normally rely on brittle, template-specific parsers that break whenever layouts change. IAT Automation dynamically generates Pydantic extraction schemas tailored to each document type and verifies every output through an LLM-as-a-Judge feedback loop, delivering reliable structured business data at scale.",
+      "highlights": [
+        "Dynamically generated Pydantic schemas adapt extraction contracts per document type without pipeline changes",
+        "Built-in LLM-as-a-Judge evaluation node (Gemini 3.8 Flash & Gemini 3.1 Pro) continuously scores parsing fidelity",
+        "Sustains >95% extraction accuracy across varied corporate filing formats"
+      ]
     },
     {
       "id": "podcast-engine",
       "title": "Podcast Generation Engine",
       "category": "work",
-      "tech": ["Gemini 2.5 Flash", "Vibe Voice", "Demucs"],
-      "description": "Developed an automated B2B TTS pipeline transforming executive briefings into multi-speaker podcasts. Features contextual abbreviation expansion and artifact-free audio cloning."
-    },
-    {
-      "id": "rfp-swarm",
-      "title": "Autonomous RFP & Tender Response Swarm",
-      "category": "personal",
-      "tech": ["Python", "FastAPI", "Next.js", "PostgreSQL", "LangGraph"],
-      "description": "Architected a full-stack, multi-agent application to automate enterprise B2B proposal generation. Orchestrated a cyclical LangGraph swarm with a Pydantic state model to parse tender requirements and draft compliant technical responses autonomously."
+      "tech": ["Gemini 3.8 Flash", "Vibe Voice", "Demucs"],
+      "description": "An automated B2B audio publishing product that converts written executive briefings into studio-grade, multi-speaker Spotify podcasts — expanding domain jargon naturally with clean, artifact-free voice delivery.",
+      "useCase": "B2B communications teams want to distribute dense executive briefings in an engaging, listenable format without studio recording bottlenecks. The engine transforms written briefings into natural multi-speaker episodes ready for Spotify, expanding technical and financial abbreviations in context and producing clean cloned voices without audio artifacts.",
+      "highlights": [
+        "Turns written executive briefings directly into multi-speaker Spotify-ready podcasts",
+        "Contextual abbreviation expansion via Gemini 3.8 Flash prevents awkward TTS misreads",
+        "Artifact-free multi-speaker voice cloning powered by Vibe Voice and Demucs"
+      ]
     }
   ]
 }

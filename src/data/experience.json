@@ -10,20 +10,40 @@
         {
           "id": "wise",
           "title": "WISE — Web Integrated Search Engine",
-          "tech": ["RAG", "Qwen", "Llama", "GPT-5.4-mini"],
-          "description": "Architected a highly scalable hybrid RAG system handling over 15,000 corporate filings. Engineered a querying engine routing between vector search and NL-to-SQL, returning context-aware answers with low latency."
+          "tech": ["Hybrid RAG", "Qwen 0.6B", "Llama", "NL-to-SQL", "GPT-5.4-mini"],
+          "description": "Architected a hybrid RAG platform over 15,000+ corporate filings, pairing Qwen 0.6B dense vector retrieval with a Llama-driven NL-to-SQL engine. Built the query router and tuned retrieval and generation end-to-end with GPT-5.4-mini to hold multi-document financial queries under a 10-second response time."
         },
         {
-          "id": "filings-parser",
-          "title": "AI-Based Corporate Filings Parser",
-          "tech": ["Pydantic", "Gemini 3 Flash", "Gemini 2.5 Pro"],
-          "description": "Designed an intelligent document processing pipeline extracting structured business data via dynamic Pydantic definitions. Implemented an \"LLM-as-a-Judge\" node to continuously evaluate extraction accuracy."
+          "id": "iat-automation",
+          "title": "IAT Automation",
+          "tech": ["Pydantic", "Gemini 3.8 Flash", "Gemini 3.1 Pro", "LLM-as-a-Judge"],
+          "description": "Engineered an intelligent document processing pipeline that extracts structured business data from unstructured filings via dynamically generated Pydantic schemas, adapting per document type without pipeline changes. Integrated an \"LLM-as-a-Judge\" evaluation node continuously scoring parsing fidelity to sustain >95% extraction accuracy."
         },
         {
           "id": "podcast-engine",
           "title": "Podcast Generation Engine",
-          "tech": ["Gemini 2.5 Flash", "Vibe Voice", "Demucs"],
-          "description": "Developed an automated B2B TTS pipeline transforming executive briefings into multi-speaker podcasts. Features contextual abbreviation expansion and artifact-free audio cloning."
+          "tech": ["Gemini 3.8 Flash", "Vibe Voice", "Demucs"],
+          "description": "Built an automated B2B TTS pipeline turning executive briefings into multi-speaker Spotify podcasts, featuring contextual abbreviation expansion and artifact-free voice cloning."
+        }
+      ]
+    },
+    {
+      "id": "khins-enterprises",
+      "company": "Khins Enterprises",
+      "role": "Junior Data Scientist",
+      "period": "2023 – 2024",
+      "projects": [
+        {
+          "id": "predictive-pipelines",
+          "title": "Backend Data Pipelines for Predictive Ingestion",
+          "tech": ["Python", "SQL", "Data Modeling"],
+          "description": "Engineered Python pipelines structuring complex backend data relations for predictive algorithm ingestion."
+        },
+        {
+          "id": "busy-bi-automation",
+          "title": "Legacy Extraction & BI Automation",
+          "tech": ["Python", "BUSY Accounting", "BI Dashboards"],
+          "description": "Automated legacy data extraction into BUSY accounting systems and BI dashboards, lifting overall system efficiency by 30%."
         }
       ]
     }

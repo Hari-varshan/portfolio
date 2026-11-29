@@ -1,8 +1,9 @@
 {
   "name": "HARI VARSHAN",
   "role": "AI Engineer",
-  "tagline": "Think of me as a perpetual playground resident in the world of systems. I'm slightly obsessed with designing scalable AI architectures and wiring up robust, end-to-end pipelines — always hunting for the next big lesson hidden in the code.",
-  "ps": "P.S. This portfolio is actually a product of me messing around with \"AI vibe coding.\" I wanted to see if an AI could design a clean, solid website without it screaming \"AI DESIGNED THIS\" at the top of its digital lungs. Welcome to the experiment everyone",
+  "yoe": "2+ YOE",
+  "tagline": "I design and ship production Generative AI systems — spanning LLMs, Hybrid RAG, Agentic workflows, Vision AI, and Voice AI (STT & TTS). Slightly obsessed with turning messy manual bottlenecks into fast, multi-modal pipelines that hold up in production.",
+  "ps": "P.S. This portfolio is also my playground for \"AI vibe coding\" — built to test whether an AI-crafted site can feel crisp, human, and opinionated without screaming \"AI DESIGNED THIS\" at full volume. Welcome to the refreshed edition.",
   "photo": "/profile.jpg",
   "cta": {
     "label": "View My Work",
@@ -10,13 +11,18 @@
   },
   "skills": [
     "Python",
+    "SQL",
     "FastAPI",
-    "Next.js",
-    "PostgreSQL",
-    "Docker",
+    "PyTorch",
     "LangGraph",
+    "LangChain",
     "Generative AI",
-    "RAG",
-    "Agentic AI"
+    "Hybrid RAG",
+    "Agentic AI",
+    "Vision AI",
+    "Voice AI (STT & TTS)",
+    "Docker",
+    "AWS",
+    "GCP (Vertex AI)"
   ]
 }

@@ -1,8 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
-import type { ProjectsData } from "@/types/portfolio";
+import type { Project, ProjectsData } from "@/types/portfolio";
 import { ProjectCard } from "@/components/ProjectCard";
+import { ProjectModal } from "@/components/ProjectModal";
 import projectsData from "@/data/projects.json";
 
 const data = projectsData as unknown as ProjectsData;
@@ -17,6 +19,8 @@ const headingVariants = {
 };
 
 export function Projects() {
+  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+
   return (
     <section
       id="projects"
@@ -39,10 +43,21 @@ export function Projects() {
         {/* Project grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {data.items.map((project, i) => (
-            <ProjectCard key={project.id} project={project} index={i} />
+            <ProjectCard
+              key={project.id}
+              project={project}
+              index={i}
+              onSelect={setSelectedProject}
+            />
           ))}
         </div>
       </div>
+
+      {/* Detailed project modal for non-link cards */}
+      <ProjectModal
+        project={selectedProject}
+        onClose={() => setSelectedProject(null)}
+      />
     </section>
   );
 }
